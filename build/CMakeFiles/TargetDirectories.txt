@@ -1,0 +1,3 @@
+/home/irah/study/file_parser/build/CMakeFiles/file_parser.dir
+/home/irah/study/file_parser/build/CMakeFiles/edit_cache.dir
+/home/irah/study/file_parser/build/CMakeFiles/rebuild_cache.dir
